@@ -1,0 +1,14 @@
+# backups/.htaccess
+Order deny,allow
+Deny from all
+
+# Block all access to .sql files
+<Files ~ "\.sql$">
+    Order allow,deny
+    Deny from all
+</Files>
+
+# Allow access only from PHP scripts (admin panel)
+<Files ~ "^*$">
+    Deny from all
+</Files>
